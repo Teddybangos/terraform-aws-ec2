@@ -13,6 +13,7 @@ uniquement depuis mon IP, avec un state distant sécurisé.
 - State stocké dans S3 (versioning, chiffrement, accès public bloqué)
 - Verrouillage du state avec DynamoDB
 - Aucun secret dans le dépôt (clé publique et IP passées en variables)
+- Pipeline GitHub Actions : fmt, validate et plan à chaque pull request
 
 ## Utilisation
 ```bash
